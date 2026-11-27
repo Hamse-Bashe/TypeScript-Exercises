@@ -24,6 +24,8 @@ const firstUser:User = {
     password: "11111"
 }
 
+// firstUser.id = 100 // ❌ Error: Cannot assign to 'id' because it is a read-only property.
+
 login(firstUser)
 
 
